@@ -4,3 +4,8 @@ const tasks = [
   { task: 'Send email', status: 'pending', priority: 'low' }
 ];
 
+tasks.forEach(task => {
+  if (task.priority === 'high' && task.status !== 'completed') {
+    console.log(task.task);
+  }
+});
