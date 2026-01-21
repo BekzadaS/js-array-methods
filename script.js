@@ -1,5 +1,6 @@
-const numbers = [2, 4, 6, 8];
+const tasks = [
+  { task: 'Write report', status: 'completed', priority: 'high' },
+  { task: 'Fix bug', status: 'pending', priority: 'high' },
+  { task: 'Send email', status: 'pending', priority: 'low' }
+];
 
-const allEven = numbers.every(num => num % 2 === 0);
-
-console.log(allEven);
